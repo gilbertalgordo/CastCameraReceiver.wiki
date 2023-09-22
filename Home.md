@@ -10,3 +10,5 @@ https://gist.github.com/gilbertalgordo
 
 [![OSSAR](https://github.com/gilbertalgordo/CastCameraReceiver/actions/workflows/ossar.yml/badge.svg)](https://github.com/gilbertalgordo/CastCameraReceiver/actions/workflows/ossar.yml)
 
+[![pages-build-deployment](https://github.com/gilbertalgordo/CastCameraReceiver/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/CastCameraReceiver/actions/workflows/pages/pages-build-deployment)
+
