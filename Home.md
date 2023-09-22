@@ -8,3 +8,5 @@ https://gist.github.com/gilbertalgordo
 
 [![Node.js Package](https://github.com/gilbertalgordo/CastCameraReceiver/actions/workflows/npm-publish-github-packages.yml/badge.svg)](https://github.com/gilbertalgordo/CastCameraReceiver/actions/workflows/npm-publish-github-packages.yml)
 
+[![OSSAR](https://github.com/gilbertalgordo/CastCameraReceiver/actions/workflows/ossar.yml/badge.svg)](https://github.com/gilbertalgordo/CastCameraReceiver/actions/workflows/ossar.yml)
+
